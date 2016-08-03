@@ -1,0 +1,1 @@
+Fabrikaya giriş yapan araçların giriş ve çıkışlarını takip edebilmek ve raporlamak için yapmam istenilen bir otomasyon projesi.
